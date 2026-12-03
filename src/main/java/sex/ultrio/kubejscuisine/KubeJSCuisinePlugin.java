@@ -10,6 +10,6 @@ public class KubeJSCuisinePlugin implements KubeJSPlugin {
 	}
 
 	public void registerBindings(BindingRegistry bindings) {
-		bindings.add("CulinaryIngredient", IngredientConfig.IngredientEntry.class);
+
 	}
 }

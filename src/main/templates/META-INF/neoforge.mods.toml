@@ -46,7 +46,7 @@ authors="Ultrio"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-Example mod description.
+Compatibility mod between KubeJS and Cuisine Delight.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
@@ -84,6 +84,15 @@ Example mod description.
     # This version range declares a minimum of the current minecraft version up to but not including the next major version
     versionRange="${minecraft_version_range}"
     ordering="NONE"
+    side="BOTH"
+
+# Here's another dependency
+[[dependencies.${mod_id}]]
+    modId="kubejs"
+    type="required"
+    reason="dude you literally installed a kubejs addon *without* kubejs are you dumb"
+    versionRange="[2101.7.2-build.381,)"
+    ordering="AFTER"
     side="BOTH"
 
 # Features are specific properties of the game environment, that you may want to declare you require. This example declares

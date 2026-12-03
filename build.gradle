@@ -151,6 +151,7 @@ dependencies {
     // http://www.gradle.org/docs/current/userguide/dependency_management.html
     implementation "maven.modrinth:gOQjCAAD:gdWm3nOx"   // Cuisine Delight
     implementation "maven.modrinth:umyGl7zF:GDXCpKlp"   // KubeJS
+    implementation "maven.modrinth:sk9knFPE:cQ4POTah"   // Rhino
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
