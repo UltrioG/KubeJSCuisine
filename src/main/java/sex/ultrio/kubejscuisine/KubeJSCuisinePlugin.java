@@ -1,8 +1,9 @@
 package sex.ultrio.kubejscuisine;
 
 import dev.latvian.mods.kubejs.plugin.KubeJSPlugin;
+import dev.latvian.mods.kubejs.registry.BuilderTypeRegistry;
 import dev.latvian.mods.kubejs.script.BindingRegistry;
-import dev.xkmc.cuisinedelight.content.logic.IngredientConfig;
+import sex.ultrio.kubejscuisine.wrappers.IngredientCulinaryDataBuilder;
 
 public class KubeJSCuisinePlugin implements KubeJSPlugin {
 	public void init() {
@@ -10,6 +11,11 @@ public class KubeJSCuisinePlugin implements KubeJSPlugin {
 	}
 
 	public void registerBindings(BindingRegistry bindings) {
+		bindings.add("IngredientCulinaryDataBuilder", IngredientCulinaryDataBuilder.class);
+	}
+
+	@Override
+	public void registerBuilderTypes(BuilderTypeRegistry registry) {
 
 	}
 }
